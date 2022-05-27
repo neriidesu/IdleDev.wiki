@@ -1,0 +1,1 @@
+[Home](https://github.com/NotToxicDev/IdleDev/wiki)
